@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/mamdous-usual/leetcode/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/mamdous-usual/leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/mamdous-usual/leetcode/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/mamdous-usual/leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 ## Binary Search
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | ------- |
 | [0088-merge-sorted-array](https://github.com/mamdous-usual/leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/mamdous-usual/leetcode/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/mamdous-usual/leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/mamdous-usual/leetcode/tree/master/0268-missing-number) |
 | [0948-sort-an-array](https://github.com/mamdous-usual/leetcode/tree/master/0948-sort-an-array) |
 ## Two Pointers
@@ -106,7 +108,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/mamdous-usual/leetcode/tree/master/0169-majority-element) |
-## BoyerÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂMoore Majority Vote Algorithm
+## BoyerÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂMoore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/mamdous-usual/leetcode/tree/master/0169-majority-element) |
@@ -137,5 +139,6 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 ## String
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/mamdous-usual/leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/mamdous-usual/leetcode/tree/master/0344-reverse-string) |
 <!---LeetCode Topics End-->
